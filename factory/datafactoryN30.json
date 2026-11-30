@@ -1,0 +1,16 @@
+{
+	"name": "datafactoryN30",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9027a953-8d24-4a0e-8f4a-48fe9fe32738",
+		"tenantId": "0d3b6930-2095-4a19-a345-638718bf7b81"
+	}
+}
