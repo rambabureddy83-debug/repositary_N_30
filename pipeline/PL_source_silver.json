@@ -75,13 +75,12 @@
 				"userProperties": [],
 				"typeProperties": {
 					"source": {
-						"type": "AzureSqlSource",
-						"sqlReaderQuery": {
+						"type": "PostgreSqlV2Source",
+						"query": {
 							"value": "select * from PUBLIC.@{activity('Read table details').output.firstRow.source_table_name}",
 							"type": "Expression"
 						},
-						"queryTimeout": "02:00:00",
-						"partitionOption": "None"
+						"queryTimeout": "02:00:00"
 					},
 					"sink": {
 						"type": "ParquetSink",
@@ -104,7 +103,7 @@
 				},
 				"inputs": [
 					{
-						"referenceName": "DS_metasource_30",
+						"referenceName": "DS_postgres",
 						"type": "DatasetReference"
 					}
 				],
