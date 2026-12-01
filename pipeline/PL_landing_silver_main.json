@@ -48,6 +48,7 @@
 						"value": "@activity('get the list of table_id').output.value",
 						"type": "Expression"
 					},
+					"isSequential": false,
 					"activities": [
 						{
 							"name": "ingeston from source_silver",
@@ -99,7 +100,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "insert into ctrl.audit_log (adf_run_id,table_id,stage,status,start_time)VALUES\n('@{pipeline().parameters.adf_run_id}',{item().table_id},'source_to_silver','In-progress',sysutcdatetime())",
+											"value": "insert into ctrl.audit_log (adf_run_id,table_id,stage,status,start_time)VALUES\n('@{pipeline().parameters.adf_run_id}',@{item().table_id},'source_to_silver','In-progress',sysutcdatetime())",
 											"type": "Expression"
 										}
 									}
