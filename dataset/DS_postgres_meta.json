@@ -1,10 +1,6 @@
 {
 	"name": "DS_postgres_meta",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "LS_postgres",
-			"type": "LinkedServiceReference"
-		},
 		"annotations": [],
 		"type": "PostgreSqlV2Table",
 		"schema": []

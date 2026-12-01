@@ -1,10 +1,6 @@
 {
 	"name": "DS_parquet",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "LS_landing_30",
-			"type": "LinkedServiceReference"
-		},
 		"parameters": {
 			"folder_name": {
 				"type": "string"

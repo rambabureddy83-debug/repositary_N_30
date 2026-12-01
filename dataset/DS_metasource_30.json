@@ -1,10 +1,6 @@
 {
 	"name": "DS_metasource_30",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "LS_metasource_30",
-			"type": "LinkedServiceReference"
-		},
 		"annotations": [],
 		"type": "AzureSqlTable",
 		"schema": []
