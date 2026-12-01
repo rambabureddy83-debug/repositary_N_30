@@ -1,0 +1,19 @@
+{
+	"name": "LS_Notebook",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405614772725695.15.azuredatabricks.net",
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_keyvault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "Accesstoken"
+			},
+			"existingClusterId": "1130-134636-sm9fmx8c"
+		}
+	}
+}
